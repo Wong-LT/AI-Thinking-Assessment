@@ -1,0 +1,57 @@
+# AI Thinking Assessment
+
+**A self-assessment skill for Codex** · [中文](README.md) · [Scoring guide](skills/ai-thinking-assessment/references/rubric.md) · [CC BY-NC 4.0](LICENSE)
+
+Pick a conversation in which you made a decision with AI. See how you framed the problem, tested a hypothesis and reviewed the answer. Each assessment ends with one move you can try in your next task.
+
+> An assistant says attendance rose from 25 people to 40, so the new invitation worked. You ask how many people registered. The counts were 25 of 50 and 40 of 100. Attendance rose, but the attendance rate fell from 50% to 40%. Checking the denominator shows careful review. Identifying the effect of the invitation still takes a fair comparison.
+
+## Get started
+
+**1 · Install** in Codex with [the skill installer](https://learn.chatgpt.com/docs/build-skills). Installation does not run an assessment. Restart Codex if the skill does not appear.
+
+```text
+$skill-installer Install ai-thinking-assessment from https://github.com/Wong-LT/AI-Thinking-Assessment/tree/main/skills/ai-thinking-assessment
+```
+
+**2 · Start one assessment** in a conversation where you have worked with AI. Type the skill name or select it explicitly and specify the material to use.
+
+```text
+$ai-thinking-assessment Assess how I reasoned and worked with AI in this conversation. Give evidence, a counterexample if available, and one practical change.
+```
+
+**3 · Focus on one skill** if you prefer. For an earlier task, include a short redacted excerpt with speaker labels and the decision you made.
+
+```text
+$ai-thinking-assessment Assess only how I reviewed the answer in the excerpt below. Separate what I spotted from what the assistant noticed first.
+```
+
+## Interpreting the result
+
+| Reasoning · 50 points | AI collaboration · 50 points |
+|---|---|
+| A1 Problem framing | B1 Communicating requirements |
+| A2 Logical reasoning | B2 Planning |
+| A3 Systems thinking | B3 Oversight and delegated authority |
+| A4 Innovation | B4 Reviewing and correcting |
+| A5 Metacognition | B5 Capturing experience and automating repeat work |
+
+Each item is worth 0–10 in half-point steps. The response links each judgment to an observation and reports confidence separately. A missing item stays **N/A**. A dimension needs five supported ratings, and a total needs all ten. There is no rescaling.
+
+An exploratory idea does not lose points for being bold. The assessment looks at how you tested it, whether you treated it as established, and how you responded to contrary evidence. The assistant's independent work is credited to the assistant.
+
+**Example of a partial result** · A transcript shows you spotted the missing denominator, checked the counts and withdrew a causal claim. B4 might earn 8/10 with medium confidence. If that is the only item requested, the result ends with an observation and a suggested check, without an overall grade.
+
+The skill replies in your language. The [full fictional exercise](examples/worked-example.md), [rubric](skills/ai-thinking-assessment/references/rubric.md) and [report template](skills/ai-thinking-assessment/references/report.md) are written primarily in Chinese. This is a reflection aid. Scores depend on the sample and model and do not measure IQ, innate ability or population rank.
+
+## Privacy and invocation
+
+- [Implicit invocation is disabled](skills/ai-thinking-assessment/agents/openai.yaml). Each assessment requires a fresh user request. No schedules or background monitoring.
+- The skill uses only authorized material visible in the conversation. It does not search other chats, create a profile, upload conversations or scores, contact the author or write reports to disk. Results appear in the current conversation.
+- The package contains only text and configuration. The host platform's data processing and retention settings still apply. Redact sensitive details before use. Keep real conversations and scores out of public issues and pull requests.
+
+## License and feedback
+
+© 2026 [Wong-LT](https://github.com/Wong-LT) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt the material for noncommercial purposes subject to the license. **Commercial use is not licensed.** See [LICENSE](LICENSE).
+
+Suggestions with fictional examples are welcome. The maintainer reviews proposed changes. [Read the skill instructions](skills/ai-thinking-assessment/SKILL.md).

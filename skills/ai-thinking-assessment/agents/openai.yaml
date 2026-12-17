@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Thinking Assessment"
+  short_description: "Review your reasoning and AI collaboration on request"
+  default_prompt: "Use $ai-thinking-assessment to assess how I reasoned and worked with AI in this conversation. Show evidence and leave unsupported items unscored."
+
+policy:
+  allow_implicit_invocation: false
