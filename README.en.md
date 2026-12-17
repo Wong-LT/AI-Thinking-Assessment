@@ -36,7 +36,7 @@ $ai-thinking-assessment Assess only how I reviewed the answer in the excerpt bel
 | A4 Innovation | B4 Reviewing and correcting |
 | A5 Metacognition | B5 Capturing experience and automating repeat work |
 
-Each item is worth 0–10 in half-point steps. The response links each judgment to an observation and reports confidence separately. A missing item stays **N/A**. A dimension needs five supported ratings, and a total needs all ten. There is no rescaling.
+Each item is worth 0–10 in half-point steps. The response links each judgment to an observation and reports confidence separately. A missing item stays **N/A**. A dimension needs five supported ratings, and a total needs all ten. There is no rescaling. Scores above 8 require evidence across independent tasks, so a single task is capped at 8 per item.
 
 An exploratory idea does not lose points for being bold. The assessment looks at how you tested it, whether you treated it as established, and how you responded to contrary evidence. The assistant's independent work is credited to the assistant.
 
